@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+  <script>
+    var englishMarks = +prompt("enter your english marks");
+    var urduMarks = +prompt("enter your urdu marks");
+    var mathsMarks = +prompt("enter your maths marks");
+    var ialamiyatMarks = +prompt("enter your islamiyat marks");
+    var physicsMarks = +prompt("enter your physics marks");
+    var chemistryMarks = +prompt("enter your chemistry marks");
+    var obtainedMarks = englishMarks+urduMarks+mathsMarks+ialamiyatMarks+physicsMarks+chemistryMarks;
+    var totalMarks = 600;
+    var percentage = (obtainedMarks / totalMarks) *100;
+    alert(percentage);
+    if (percentage >= 80) {
+            alert("You have secured A1 grade!")
+        } else if (percentage >= 70 && percentage < 80) {
+            alert("You have secured A grade!")
+        } else if (percentage >= 60 && percentage < 70) {
+            alert("You have secured B grade!")
+        } else if (percentage >= 50 && percentage < 60) {
+            alert("You have secured C grade!")
+        } else if (percentage >= 40 && percentage < 50) {
+            alert("you have secured D grade!")
+        } else {
+            alert("You are fail")
+        }
+
+  </script>  
+</body>
+</html>
